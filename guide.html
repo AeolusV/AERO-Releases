@@ -10,7 +10,7 @@
     <meta name="author" content="Aeolus" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="AERO 使用指南 — 几步开始，每天顺手。" />
-    <meta property="og:description" content="下载、完整解压、打开 AERO。读懂六盏灯，选择你的外观，再开启 Hey Codex。" />
+    <meta property="og:description" content="完整解压、打开 AERO。读懂六盏灯，选择你的外观，再开启 Hey Codex。" />
     <link rel="canonical" href="https://aeolusv.github.io/AERO-Releases/guide.html" />
     <meta property="og:url" content="https://aeolusv.github.io/AERO-Releases/guide.html" />
     <meta property="og:image" content="https://aeolusv.github.io/AERO-Releases/assets/aero-cover-ZUNXvqFS.jpg" />
@@ -18,9 +18,9 @@
     <meta name="description" content="几步开始使用 AERO：读懂任务灯，定制控制栏，开启 Hey Codex 语音唤醒。" />
     <link rel="icon" href="./assets/aero-logo-CHfdccf_.svg" type="image/svg+xml" />
     <title>AERO 使用指南 — 从第一次启动，到顺手使用</title>
-    <script type="module" crossorigin src="./assets/guide-CW_FVFmu.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/navigation-BCsgY0eB.js">
-    <link rel="stylesheet" crossorigin href="./assets/navigation-C_8U6QEJ.css">
+    <script type="module" crossorigin src="./assets/guide-CXcdUoHW.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/navigation-rNlKagBD.js">
+    <link rel="stylesheet" crossorigin href="./assets/navigation-axlNs17X.css">
   </head>
   <body>
     <a class="skip-link site-button secondary-button" href="#main-content">跳到主要内容</a>
@@ -28,7 +28,7 @@
     <div class="site guide-site" id="top">
       <header class="site-header">
         <a class="wordmark" href="./index.html" aria-label="AERO 首页"><svg aria-hidden="true"><use href="#aero-symbol"/></svg><span>AERO</span></a>
-        <nav class="desktop-nav" aria-label="主要导航"><a href="./index.html#experience">产品体验</a><a href="./index.html#purchase">下载</a><a href="./guide.html" aria-current="page">使用指南</a></nav>
+        <nav class="desktop-nav" aria-label="主要导航"><a href="./index.html#experience">产品体验</a><a href="./index.html#purchase">开放信息</a><a href="./guide.html" aria-current="page">使用指南</a></nav>
         <a class="site-button secondary-button site-button--small header-action" href="./index.html">返回官网 <span class="button-arrow" aria-hidden="true">↗</span></a>
         <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-navigation"><span></span><span></span></button>
         <nav class="mobile-nav" id="mobile-navigation" aria-label="移动导航" inert><a href="./index.html">产品首页</a><a href="#install">安装与启动</a><a href="#everyday">日常使用</a><a href="#voice">Hey Codex</a><a href="#troubleshooting">常见问题</a></nav>
@@ -41,15 +41,14 @@
             <section class="guide-chapter" id="install" aria-labelledby="install-title">
               <p class="guide-chapter-index">01 / GET STARTED</p><h2 id="install-title">打开它，就在手边。</h2><p class="guide-lead">先打开 Codex，再让 AERO 陪你工作。</p>
               <div class="guide-callout guide-download">
-                <div class="guide-download-heading"><b>AERO · Windows 便携版</b><span>Beta 8</span></div>
-                <p>下载 ZIP，完整解压后打开 AERO.exe。无需安装 Node.js。</p>
-                <a class="site-button primary-button" href="https://github.com/AeolusV/AERO-Releases/releases/download/v0.1.0-beta.8/AERO-0.1.0-beta.8-win-x64.zip" data-aero-download>下载 Windows 版 <svg class="button-download" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a>
-                <a class="guide-release-link" href="https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8" target="_blank" rel="noopener noreferrer">查看版本说明 <span aria-hidden="true">↗</span></a>
-                <details class="guide-download-check"><summary>核对下载文件</summary><div><p>同时下载<a class="guide-text-link" href="https://github.com/AeolusV/AERO-Releases/releases/download/v0.1.0-beta.8/AERO-0.1.0-beta.8-win-x64.zip.sha256"> SHA-256 校验文件</a>。在下载目录打开 PowerShell，运行：</p><pre><code>Get-FileHash -LiteralPath '.\AERO-0.1.0-beta.8-win-x64.zip' -Algorithm SHA256</code></pre><p>将输出的 Hash 与校验文件中的内容比较，两者应一致。认准应用 ZIP，GitHub 的 Source code 下载项只包含说明文档。</p></div></details>
+                <div class="guide-download-heading"><b>AERO · Windows 便携版</b><span>即将开放</span></div>
+                <p>取得应用包后，完整解压并打开 AERO.exe。无需安装 Node.js。</p>
+                <a class="site-button secondary-button" href="./index.html#purchase">了解开放信息 <span class="button-arrow" aria-hidden="true">↗</span></a>
+                <details class="guide-download-check"><summary>核对应用文件</summary><div><p>取得应用包及随附的 SHA-256 校验文件后，在 PowerShell 运行（将路径替换为实际文件名）：</p><pre><code>Get-FileHash -LiteralPath '.\AERO-0.1.0-beta.8-win-x64.zip' -Algorithm SHA256</code></pre><p>将输出的 Hash 与随附校验文件中的内容比较，两者应一致。</p></div></details>
               </div>
               <ol class="guide-steps">
                 <li><div><h3>打开 Codex Desktop</h3><p>登录 Codex，并打开一个任务。AERO 会与它一起工作。</p></div></li>
-                <li><div><h3>完整解压应用包</h3><p>将下载的 AERO-0.1.0-beta.8-win-x64.zip 完整解压到喜欢的文件夹，保留包内所有文件。</p></div></li>
+                <li><div><h3>完整解压应用包</h3><p>将取得的 AERO 应用包完整解压到喜欢的文件夹，保留包内所有文件。</p></div></li>
                 <li><div><h3>打开 AERO.exe</h3><p>无需安装。打开后，把控制栏拖到顺手的位置。想用语音时，再去设置里开启。</p></div></li>
               </ol>
               <figure class="guide-figure guide-figure--rail"><div class="guide-image-stage"><a href="./assets/full-bar-Cg_P4tj5.png" target="_blank" rel="noopener" aria-label="放大完整控制栏截图"><img src="./assets/full-bar-Cg_P4tj5.png" alt="AERO 完整控制栏，六盏任务灯旁是推理档位与常用操作" width="1196" height="72" decoding="async" /></a></div><figcaption><span>01</span>打开 AERO 后，任务灯和常用操作就在这条控制栏里。点击图片可放大。</figcaption></figure>
