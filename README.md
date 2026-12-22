@@ -8,7 +8,9 @@ AERO 是为 Codex Desktop 设计的 Windows 桌面伴侣。六盏任务灯、一
 
 ![AERO 完整控制栏](images/full-bar.png)
 
-[下载 Beta 8](https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8) · [使用指南](USAGE.md) · [更新内容](CHANGELOG.md)
+[产品官网](https://aeolusv.github.io/AERO-Releases/) · [使用指南](USAGE.md) · [更新内容](CHANGELOG.md)
+
+**即将开放** · Windows x64
 
 ## 看得见进展，也留得住专注。
 
@@ -34,9 +36,9 @@ AERO 在本地识别唤醒词。听到 Hey Codex 后暂停聆听、让出麦克�
 
 ## 开始使用
 
-下载 Release 中的 Windows x64 ZIP，完整解压，打开 `AERO.exe`。需要已安装并登录的 Codex Desktop。当前 Beta 未签名，下载后请核对来源与校验文件。
+取得 AERO 应用包后，完整解压，打开 `AERO.exe`。需要已安装并登录的 Codex Desktop。应用包暂不提供公开下载；你可以先阅读使用指南，了解 AERO 的日常操作与语音设置。
 
-本仓库提供发布构建、使用说明及许可。AERO 源码不在此发布。
+本仓库提供产品说明、使用指南及许可。AERO 源码不在此发布。
 
 ## 使用授权
 

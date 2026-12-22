@@ -4,8 +4,10 @@
 
 ## 安装与启动
 
+应用包即将开放。以下步骤适用于已取得作者提供的应用包的用户。[查看官网](https://aeolusv.github.io/AERO-Releases/)。
+
 1. 打开并登录 Codex Desktop。
-2. 从 [Beta 8 下载页](https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8) 下载 Windows x64 ZIP 和同名 `.sha256` 文件。
+2. 准备作者提供的 Windows x64 ZIP 和同名 `.sha256` 文件。
 3. 完整解压应用包，保留包内所有文件，打开 `AERO.exe`。
 
 无需另外安装 Node.js。Beta 尚未签名，遇到 Windows 提示时先核对文件来源。可在 PowerShell 中运行 `Get-FileHash -LiteralPath '安装包的完整路径.zip' -Algorithm SHA256`，与 `.sha256` 中的值比较。
@@ -64,7 +66,7 @@ AERO 在本地识别唤醒词，不上传音频，也不消耗 Codex 额度；�
 
 连接不上时，先确认 Codex 已打开并登录。听不到唤醒词时，暂停监听、重选麦克风，再试听。显示“听到了”但未打开 Voice 时，检查是否只在试听，以及 Codex 的快捷键是否正确。
 
-若提示应用文件损坏或已被修改，请从作者发布页重新下载并完整解压。不要把不同版本的文件混在一起，也不要关闭系统安全保护。
+若提示应用文件损坏或已被修改，请联系作者重新获取应用包并完整解压。不要把不同版本的文件混在一起，也不要关闭系统安全保护。
 
 问题可在本仓库的 Issues 中反馈，请附 Windows、Codex、AERO 版本与具体情况，无需提供登录文件或私人对话。
 

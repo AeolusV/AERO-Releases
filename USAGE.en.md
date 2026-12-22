@@ -4,8 +4,10 @@
 
 ## Install and open
 
+Coming soon. These steps are for users who have received an author-provided application package. [View the website](https://aeolusv.github.io/AERO-Releases/).
+
 1. Open Codex Desktop and sign in.
-2. Download the Windows x64 ZIP and matching `.sha256` file from [Beta 8](https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8).
+2. Prepare the author-provided Windows x64 ZIP and matching `.sha256` file.
 3. Extract the entire folder, keep its files together and open `AERO.exe`.
 
 Node.js is not required. This Beta is unsigned. Verify the author-provided download source and checksum before proceeding through a Windows warning. In PowerShell, use `Get-FileHash -LiteralPath 'full-path-to-package.zip' -Algorithm SHA256` and compare it with the `.sha256` file.
@@ -64,7 +66,7 @@ Closing the bar hides AERO to the tray; enabled listening continues. Right-click
 
 For connection issues, confirm Codex is open and signed in. For wake issues, pause, reselect your microphone and try again. If the phrase is heard without opening Voice, check whether you are in the listening test and verify the Codex shortcut.
 
-If AERO reports modified or damaged files, download a fresh author-published package and extract it fully. Do not mix files from different versions or disable system security. Report issues with your Windows, Codex and AERO versions; private conversations and sign-in files are not needed.
+If AERO reports modified or damaged files, contact the author for a fresh package and extract it fully. Do not mix files from different versions or disable system security. Report issues with your Windows, Codex and AERO versions; private conversations and sign-in files are not needed.
 
 ## Permission to use
 

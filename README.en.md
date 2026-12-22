@@ -8,7 +8,9 @@ AERO is a Windows desktop companion for Codex Desktop. Six task lights and a lig
 
 ![AERO full control bar](images/full-bar.png)
 
-[Download Beta 8](https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8) · [User guide](USAGE.en.md) · [What's new](CHANGELOG.md)
+[Website](https://aeolusv.github.io/AERO-Releases/) · [User guide](USAGE.en.md) · [What's new](CHANGELOG.md)
+
+**Coming soon** · Windows x64
 
 ## Stay aware. Stay with your work.
 
@@ -34,9 +36,9 @@ AERO recognizes the wake phrase locally. It then pauses listening, releases the 
 
 ## Get started
 
-Download the Windows x64 ZIP from Releases, extract the entire folder and open `AERO.exe`. A signed-in Codex Desktop is required. The current Beta is unsigned; verify the download source and checksum.
+Once you receive the AERO package, extract the entire folder and open `AERO.exe`. A signed-in Codex Desktop is required. Public downloads are not currently available. Explore the user guide to get familiar with the controls and voice setup.
 
-This repository contains release builds, user documentation and license notices. AERO's application source is not published here.
+This repository contains product information, user documentation and license notices. AERO's application source is not published here.
 
 ## Permission to use
 
