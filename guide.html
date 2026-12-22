@@ -1,0 +1,207 @@
+<!doctype html>
+<!-- Copyright (c) 2026 Aeolus. See LICENSE. -->
+<html lang="zh-CN">
+  <head>
+    <style data-page-transition>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}}</style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f6f8fc" />
+    <meta name="author" content="Aeolus" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AERO 使用指南 — 几步开始，每天顺手。" />
+    <meta property="og:description" content="下载、完整解压、打开 AERO。读懂六盏灯，选择你的外观，再开启 Hey Codex。" />
+    <link rel="canonical" href="https://aeolusv.github.io/AERO-Releases/guide.html" />
+    <meta property="og:url" content="https://aeolusv.github.io/AERO-Releases/guide.html" />
+    <meta property="og:image" content="https://aeolusv.github.io/AERO-Releases/assets/aero-cover-ZUNXvqFS.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="description" content="几步开始使用 AERO：读懂任务灯，定制控制栏，开启 Hey Codex 语音唤醒。" />
+    <link rel="icon" href="./assets/aero-logo-CHfdccf_.svg" type="image/svg+xml" />
+    <title>AERO 使用指南 — 从第一次启动，到顺手使用</title>
+    <script type="module" crossorigin src="./assets/guide-CYyKyLCO.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/navigation-uhmoO62r.js">
+    <link rel="stylesheet" crossorigin href="./assets/navigation-DilnrKNr.css">
+  </head>
+  <body>
+    <a class="skip-link site-button secondary-button" href="#main-content">跳到主要内容</a>
+    <svg class="symbol-library" aria-hidden="true"><symbol id="aero-symbol" viewBox="0 0 36 36"><path d="M26.35 17.9A8.35 8.35 0 1 1 18 9.55A8.35 8.35 0 0 1 26.35 17.9V24.95" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+    <div class="site guide-site" id="top">
+      <header class="site-header">
+        <a class="wordmark" href="./index.html" aria-label="AERO 首页"><svg aria-hidden="true"><use href="#aero-symbol"/></svg><span>AERO</span></a>
+        <nav class="desktop-nav" aria-label="主要导航"><a href="./index.html#experience">产品体验</a><a href="./index.html#purchase">下载</a><a href="./guide.html" aria-current="page">使用指南</a></nav>
+        <a class="site-button secondary-button site-button--small header-action" href="./index.html">返回官网 <span class="button-arrow" aria-hidden="true">↗</span></a>
+        <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="mobile-navigation"><span></span><span></span></button>
+        <nav class="mobile-nav" id="mobile-navigation" aria-label="移动导航" inert><a href="./index.html">产品首页</a><a href="#install">安装与启动</a><a href="#everyday">日常使用</a><a href="#voice">Hey Codex</a><a href="#troubleshooting">常见问题</a></nav>
+      </header>
+      <main class="guide-main" id="main-content" tabindex="-1">
+        <div class="guide-hero"><p class="guide-eyebrow">AERO / GUIDE</p><h1>从这里，<br />开始你的 AERO。</h1><p>打开 AERO，看见任务进展。<br class="guide-desktop-break" />再把外观与操作，设成你喜欢的样子。</p><span class="guide-platform">Windows x64 · 搭配 Codex Desktop 使用</span></div>
+        <div class="guide-layout">
+          <aside class="guide-sidebar"><nav aria-label="教程目录"><span>本页内容</span><a href="#install">01 · 安装与启动</a><a href="#everyday">02 · 任务与控制栏</a><a href="#voice">03 · Hey Codex</a><a href="#troubleshooting">04 · 常见问题</a><a href="#license">05 · 使用与授权</a></nav><div class="guide-reading" aria-hidden="true"><span>随时回来，接着看。</span><i></i></div></aside>
+          <div class="guide-content">
+            <section class="guide-chapter" id="install" aria-labelledby="install-title">
+              <p class="guide-chapter-index">01 / GET STARTED</p><h2 id="install-title">打开它，就在手边。</h2><p class="guide-lead">先打开 Codex，再让 AERO 陪你工作。</p>
+              <div class="guide-callout guide-download">
+                <div class="guide-download-heading"><b>AERO · Windows 便携版</b><span>Beta 8</span></div>
+                <p>下载 ZIP，完整解压后打开 AERO.exe。无需安装 Node.js。</p>
+                <a class="site-button primary-button" href="https://github.com/AeolusV/AERO-Releases/releases/download/v0.1.0-beta.8/AERO-0.1.0-beta.8-win-x64.zip" data-aero-download>下载 Windows 版 <svg class="button-download" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg></a>
+                <a class="guide-release-link" href="https://github.com/AeolusV/AERO-Releases/releases/tag/v0.1.0-beta.8" target="_blank" rel="noopener noreferrer">查看版本说明 <span aria-hidden="true">↗</span></a>
+                <details class="guide-download-check"><summary>核对下载文件</summary><div><p>同时下载<a class="guide-text-link" href="https://github.com/AeolusV/AERO-Releases/releases/download/v0.1.0-beta.8/AERO-0.1.0-beta.8-win-x64.zip.sha256"> SHA-256 校验文件</a>。在下载目录打开 PowerShell，运行：</p><pre><code>Get-FileHash -LiteralPath '.\AERO-0.1.0-beta.8-win-x64.zip' -Algorithm SHA256</code></pre><p>将输出的 Hash 与校验文件中的内容比较，两者应一致。认准应用 ZIP，GitHub 的 Source code 下载项只包含说明文档。</p></div></details>
+              </div>
+              <ol class="guide-steps">
+                <li><div><h3>打开 Codex Desktop</h3><p>登录 Codex，并打开一个任务。AERO 会与它一起工作。</p></div></li>
+                <li><div><h3>完整解压应用包</h3><p>将下载的 AERO-0.1.0-beta.8-win-x64.zip 完整解压到喜欢的文件夹，保留包内所有文件。</p></div></li>
+                <li><div><h3>打开 AERO.exe</h3><p>无需安装。打开后，把控制栏拖到顺手的位置。想用语音时，再去设置里开启。</p></div></li>
+              </ol>
+              <figure class="guide-figure guide-figure--rail"><div class="guide-image-stage"><a href="./assets/full-bar-Cg_P4tj5.png" target="_blank" rel="noopener" aria-label="放大完整控制栏截图"><img src="./assets/full-bar-Cg_P4tj5.png" alt="AERO 完整控制栏，六盏任务灯旁是推理档位与常用操作" width="1196" height="72" decoding="async" /></a></div><figcaption><span>01</span>打开 AERO 后，任务灯和常用操作就在这条控制栏里。点击图片可放大。</figcaption></figure>
+              <div class="guide-note"><b>换到新版本</b><p>先从系统托盘退出 AERO，再把新版完整解压到新文件夹后打开。已有外观与语音设置会保留。</p></div>
+              <p class="guide-small">Beta 应用包尚未签名。遇到 Windows 安全提示，请先核对下载来源和校验文件；无需关闭系统安全保护。</p>
+            </section>
+            <section class="guide-chapter" id="everyday" aria-labelledby="everyday-title">
+              <p class="guide-chapter-index">02 / EVERYDAY</p><h2 id="everyday-title">六盏灯，六个任务。</h2><p class="guide-lead">颜色告诉你进展。悬停看工作区与任务名称，点击回到对应的对话。</p>
+              <div class="guide-status-table" role="table" aria-label="默认任务灯颜色含义">
+                <div role="row"><span role="cell"><i class="guide-dot" aria-hidden="true"></i>白色 · 待命</span><p role="cell">暂时没有进行中的任务。</p></div>
+                <div role="row"><span role="cell"><i class="guide-dot guide-dot--blue" aria-hidden="true"></i>蓝色 · 工作中</span><p role="cell">Codex 正在处理任务。</p></div>
+                <div role="row"><span role="cell"><i class="guide-dot guide-dot--green" aria-hidden="true"></i>绿色 · 已完成</span><p role="cell">可以回到对话查看结果。</p></div>
+                <div role="row"><span role="cell"><i class="guide-dot guide-dot--yellow" aria-hidden="true"></i>黄色 · 等待输入</span><p role="cell">需要你的回应或批准。</p></div>
+                <div role="row"><span role="cell"><i class="guide-dot guide-dot--pink" aria-hidden="true"></i>粉色 · 需要处理</span><p role="cell">任务遇到问题，返回 Codex 检查。</p></div>
+              </div>
+              <p class="guide-small">以上为默认灯色，也可以在设置中自选。</p>
+              <figure class="guide-figure guide-figure--mini"><div class="guide-image-stage"><a href="./assets/mini-bar-CEUxzIZm.png" target="_blank" rel="noopener" aria-label="放大迷你控制栏截图"><img src="./assets/mini-bar-CEUxzIZm.png" alt="深色迷你栏，六盏圆形任务灯与右侧展开按钮" width="248" height="46" loading="lazy" decoding="async" /></a></div><figcaption><span>02</span>收成迷你栏后，六个任务依然看得见。右侧按钮可以随时展开。</figcaption></figure>
+              <div class="guide-pair"><article><h3>展开，操作就在手边。</h3><p>切换任务、调整推理强度、处理请求，都在完整栏里。可选档位随当前模型而变。</p></article><article><h3>收起，留更多空间。</h3><p>迷你栏保留六盏灯和一个展开按钮。两种控制栏都能自由拖动，也能吸附在屏幕边缘。</p></article></div>
+              <h3>把常用的，留在手边。</h3><p>打开设置，拖动调整控件顺序，隐藏不常用的部分。完整栏和迷你栏可分别选择明暗外观，灯色、控件尺寸和声音也可以调整。</p>
+              <div class="guide-figure-pair"><figure class="guide-figure"><div class="guide-image-stage"><a href="./assets/appearance-BSQjEIkk.png" target="_blank" rel="noopener" aria-label="放大外观设置截图"><img src="./assets/appearance-BSQjEIkk.png" alt="外观设置：分别选择完整栏和迷你栏的明暗风格，调整界面密度与声音" width="780" height="530" loading="lazy" decoding="async" /></a></div><figcaption><span>03</span>外观：选明暗、调密度，也能自选灯色。</figcaption></figure><figure class="guide-figure"><div class="guide-image-stage"><a href="./assets/controls-DtD0Zxlv.png" target="_blank" rel="noopener" aria-label="放大控件设置截图"><img src="./assets/controls-DtD0Zxlv.png" alt="控件设置：左侧拖动手柄调整顺序，右侧开关决定是否显示" width="780" height="530" loading="lazy" decoding="async" /></a></div><figcaption><span>04</span>控件：拖动左侧手柄排序，右侧开关决定显示。</figcaption></figure></div>
+              <div class="guide-note"><b>收起以后，仍在身边。</b><p>关闭悬浮栏后，AERO 会留在系统托盘，已开启的语音监听照常运行。右键托盘图标，可以找回控制栏或打开语音；选择退出，监听也随之停止。</p></div>
+            </section>
+            <section class="guide-chapter" id="voice" aria-labelledby="voice-title">
+              <p class="guide-chapter-index">03 / HEY CODEX</p><h2 id="voice-title">一句唤醒，回到对话。</h2><p class="guide-lead">语音可以稍后再设置。首次准备需要联网，之后 AERO 在本地聆听唤醒词。</p>
+              <figure class="guide-figure guide-figure--settings"><div class="guide-image-stage"><a href="./assets/voice-setup-Cjhk-RyL.png" target="_blank" rel="noopener" aria-label="放大首次准备语音截图"><img src="./assets/voice-setup-Cjhk-RyL.png" alt="首次使用语音设置，点击准备语音后下载所需文件" width="1170" height="795" loading="lazy" decoding="async" /></a></div><figcaption><span>05</span>第一次使用：点「准备语音」，AERO 会准备所需文件。</figcaption></figure>
+              <ol class="guide-steps">
+                <li><div><h3>设置语音快捷键</h3><p>打开并登录 Codex，将其 Voice 快捷键设为 <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>V</kbd>。</p></div></li>
+                <li><div><h3>点一下，准备语音</h3><p>在 AERO「设置 → 语音」中点击「准备语音」，等待所需文件下载完成。无需另装 Python，英文模型约 40 MB，另需下载运行文件。</p></div></li>
+                <li><div><h3>选好麦克风</h3><p>选择正在使用的麦克风，唤醒词填入 <span lang="en">Hey Codex</span>。更换电脑或重新连接设备后，再确认一次选择。</p></div></li>
+                <li><div><h3>先试一句</h3><p>结束 Codex Voice 并暂停监听，再点击「试试唤醒」。准备好后，在 30 秒内说出 Hey Codex，看到「听到了」即可。这一步只试听，暂不打开 Voice。</p></div></li>
+                <li><div><h3>开启监听，自然开口</h3><p>说声 Hey Codex，AERO 先暂停聆听、让出麦克风，再通过设好的快捷键唤起 Codex Voice。想直接开始，也可以点击控制栏或托盘中的语音按钮。</p></div></li>
+              </ol>
+              <h3>聊完，再次聆听。</h3><p>对话后，点击「重新监听」即可。也可在「对话结束后」选择「自动」：AERO 确认对话结束后，会恢复聆听；无法确认时则继续暂停，你可以随时手动开启。</p>
+              <figure class="guide-figure guide-figure--settings"><div class="guide-image-stage"><a href="./assets/voice-Bll4p-iP.png" target="_blank" rel="noopener" aria-label="放大麦克风与聆听设置截图"><img src="./assets/voice-Bll4p-iP.png" alt="语音设置：Hey Codex 唤醒词、麦克风、手动或自动恢复，以及右上方的聆听开关" width="1170" height="795" loading="lazy" decoding="async" /></a></div><figcaption><span>06</span>选好麦克风，试一句 Hey Codex，再开启右上方的聆听开关。</figcaption></figure>
+              <div class="guide-note"><b>想安静时，随时暂停。</b><p>点击「暂停聆听」或关闭监听开关即可。更换麦克风、唤醒词或模型前，也请先暂停，保存后重新开启。</p></div>
+              <h3>已有模型，可以直接使用。</h3><p>在「更多设置」中选择已安装 Vosk 和 sounddevice 的 Python，以及解压后的 <span lang="en">vosk-model-small-en-us-0.15</span> 文件夹。选择模型文件夹本身，不要选择 ZIP 或它外层的父目录。</p>
+              <p><a class="guide-text-link" href="https://alphacephei.com/vosk/models" target="_blank" rel="noopener noreferrer">查看 Vosk 官方模型列表 ↗</a> <a class="guide-text-link" href="https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip">下载英文模型 ↗</a></p>
+              <p class="guide-small">AERO 在本地识别唤醒词，不上传音频，也不消耗 Codex 额度；默认不保存录音或日常转写。进入 Codex Voice 后，对话需要联网，并按 Codex 自身的额度使用。</p>
+            </section>
+            <section class="guide-chapter" id="troubleshooting" aria-labelledby="help-title">
+              <p class="guide-chapter-index">04 / A LITTLE HELP</p><h2 id="help-title">需要一点帮助？</h2><p class="guide-lead">从你遇到的情况开始。</p>
+              <div class="guide-faq">
+                <details><summary>连接不上 Codex？</summary><p>打开并登录 Codex，确认可以正常对话，再回到 AERO 查看连接。如果仍无法连接，反馈时附上 Windows、Codex 与 AERO 版本即可，无需提供登录文件或私人对话。</p></details>
+                <details><summary>任务灯还没更新？</summary><p>稍等片刻，也可以回到对应任务查看进展。如果长时间不一致，请反馈当时的灯色和任务状态。</p></details>
+                <details><summary>说了 Hey Codex，没有反应？</summary><p>先看看语音设置是否正在聆听。唤醒后，AERO 会暂停监听；聊完可点击「重新监听」。仍听不到时，暂停并重选麦克风，再用「试试唤醒」试听。</p></details>
+                <details><summary>听到了，却没打开 Voice？</summary><p>「试试唤醒」只试听。开启监听后，请确认 Codex 已打开，Voice 快捷键为 Ctrl+Shift+V。无法切回 Codex 时，AERO 会暂停，避免打断其他应用。</p></details>
+                <details><summary>语音文件下载失败？</summary><p>检查网络后，重新点击「准备语音」或「重新配置」。也可以在「更多设置」中查看记录，或选择已有的 Python 和官方英文模型。</p></details>
+                <details><summary>聊完后，没有自动聆听？</summary><p>AERO 需要确认 Codex Voice 已结束，才会自动恢复。仍在暂停时，点击「重新监听」即可；也可将「对话结束后」改为「手动」。</p></details>
+              </div>
+              <div class="guide-help"><b>还需要帮助？</b><p>告诉我们 AERO、Windows 和 Codex 的版本，以及你遇到的情况。</p><a class="site-button secondary-button" href="https://github.com/AeolusV/AERO-Releases/issues" target="_blank" rel="noopener noreferrer">向 Aeolus 反馈 <span class="button-arrow" aria-hidden="true">↗</span></a><small>截图或记录中，请隐去私人对话、账号信息与个人路径。</small></div>
+            </section>
+            <section class="guide-chapter" id="license" aria-labelledby="license-title">
+              <p class="guide-chapter-index">05 / BY AEOLUS</p><h2 id="license-title">使用与授权。</h2><p>AERO 由 Aeolus 独立设计与开发，保留原创部分的全部权利。本软件仅授权使用作者发布的未修改版本，并允许必要的自用备份。</p><p>未经作者书面授权，不得修改、改写、分发、重新封装、制作衍生版本，或逆向受保护的原创实现。不得移除署名与版权声明，或以自动重写、“代码清洗”等方式规避授权。法律明确允许的行为除外。</p><p class="guide-small">完整许可如下。第三方软件、图标、商标与模型适用各自的许可或授权。</p>
+              <details class="guide-license"><summary>完整使用许可 · 中文 / English</summary><pre class="license-text">AERO — 软件使用许可 / Software Use License
+
+Copyright (c) 2026 Aeolus. All rights reserved.
+
+中文
+
+本许可仅适用于 Aeolus 拥有权利的 AERO 原创代码、文档及原创设计素材。
+AERO 为闭源软件，相关著作权及其他知识产权归 Aeolus 所有。
+本许可仅授予合法取得作者发布版本的用户在其合法控制的设备上
+安装、运行未经修改的 AERO，并为自身使用制作必要备份的权利。
+该使用授权为非独占、不可再许可的有限授权，不转移所有权或著作权，
+也不授予获取、公开或重复使用源代码的权利。
+未经授权，不得向第三方出售、出租、出借、再许可或提供副本，
+包括修改版、重新打包版或衍生作品。
+除适用法律或托管平台条款已经允许的行为外，复制、再分发、改写、
+制作衍生作品，或将上述原创内容用于其他项目，均须事先取得 Aeolus
+明确的书面授权。注明作者或保留版权声明不替代该授权。
+
+在适用法律允许限制的范围内，未经上述授权，不得对 AERO 原创部分
+进行反编译、反汇编或以重建其受保护实现为目的的逆向工程；不得
+修改、转换、混淆后再编译或重新封装并分发原创代码；不得删除、
+覆盖、伪造或以“代码清洗”、自动重写等方式规避作者署名、版权
+声明、许可或来源信息。独立实现思想或功能不因此自动构成侵权。
+本条不限制适用法律明确允许或不可排除的备份、必要修改、学习研究、
+互操作、安全分析、使用或其他行为，也不限制托管平台条款及第三方
+许可已授予的权利。不得规避合法的技术保护措施，适用法律另有规定除外。
+
+经授权的副本须保留作者信息、版权声明及本许可；额外授权约定另有
+明确规定的，以该约定为准。授权应说明用途、范围和分发方式。
+授权申请请通过项目发布仓库联系 Aeolus；提交申请不等于获准。
+本许可不追溯撤销此前依法取得的其他版本授权；相应版本仍按其随附
+许可及适用法律处理。本许可不预先承诺设备数量、付费方案、更新
+期限或支持服务。
+
+本许可不覆盖第三方软件、图标、商标、模型或其他第三方内容。
+这些内容的权利归原权利人，适用其各自许可或单独授权；参见
+THIRD_PARTY_NOTICES.md。Aeolus 不通过本文件重新许可第三方内容。
+
+在适用法律允许的范围内，项目按现状提供，不作任何明示或默示保证；
+作者不对因使用本项目产生的损失承担责任。本许可不排除不可排除的
+法定权利或责任。本项目不是 OSI 意义上的开放源代码许可项目。
+
+English
+
+This notice applies only to original AERO code, documentation, and design
+assets for which Aeolus holds the relevant rights.
+
+AERO is closed-source software. Relevant copyright and other intellectual
+property rights remain with Aeolus. Users who lawfully obtain an author-published
+release may install and run unmodified copies on devices they lawfully control
+and make necessary backups for their own use. This is a non-exclusive,
+non-sublicensable, limited permission to use; no ownership or copyright is
+transferred and no right to obtain, publish or reuse source code is granted.
+Selling, renting, lending, sublicensing or supplying copies to third parties,
+including modified, repackaged or derivative versions, requires authorization.
+
+This permission grants no general right to copy, redistribute, modify, create
+derivative works or reuse original materials in another project.
+Except where already permitted by applicable law or hosting-platform terms,
+those activities require prior, explicit written permission from Aeolus.
+Attribution alone is not permission.
+
+To the extent such restrictions are permitted by applicable law, prior written
+authorization is required to decompile, disassemble, or reverse engineer the
+original portions to reconstruct their protected implementation; to modify,
+translate, obfuscate and recompile, or repackage and distribute original code;
+or to remove, obscure, falsify, or evade attribution, copyright, license, or
+provenance information through "code washing", automated rewriting, or similar
+means. Independently implementing ideas or functionality is not automatically
+infringement. This clause does not restrict backups, necessary modifications,
+study, interoperability, security analysis, use or other activities expressly
+permitted by applicable law or non-waivable rights, hosting-platform terms or
+third-party licenses. Circumventing lawful technical protections requires
+authorization, except where applicable law provides otherwise.
+
+Authorized copies must retain the author attribution, copyright notice, and
+this license unless a separate written authorization expressly provides
+otherwise. Permission requests should specify purpose, scope, and distribution
+and be directed to Aeolus through the published project repository. A request
+does not constitute approval.
+This license does not retroactively revoke permissions lawfully obtained for
+other versions, whose accompanying terms and applicable law continue to govern.
+No device allowance, pricing, update period or support service is promised in
+advance by this license.
+
+Third-party software, icons, trademarks, models, and other third-party materials
+are excluded and remain subject to their own licenses or separate permissions.
+See THIRD_PARTY_NOTICES.md. This notice does not relicense those materials.
+
+To the extent permitted by applicable law, this project is provided as is,
+without express or implied warranty, and the author is not liable for losses
+arising from its use. Non-waivable statutory rights and obligations are not
+excluded. This is a closed-source, use-only license, not an
+OSI-approved open-source license.</pre></details>
+            </section>
+          </div>
+        </div>
+      </main>
+      <footer><a class="wordmark" href="./index.html"><svg aria-hidden="true"><use href="#aero-symbol"/></svg><span>AERO</span></a><p>© 2026 Aeolus · AERO for Codex Desktop.</p><div class="footer-links"><a href="./index.html">产品首页</a><a href="#troubleshooting">常见问题</a><a href="#license">许可</a><a href="#top">返回顶部</a></div></footer>
+    </div>
+  </body>
+</html>
