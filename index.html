@@ -7,7 +7,7 @@
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#f6f8fc" />
     <meta name="author" content="Aeolus" />
-    <meta name="description" content="让任务留在视野里。AERO 为 Windows 上的 Codex Desktop 带来六盏任务灯、随手可及的常用操作和 Hey Codex 本地唤醒。下载 Beta 8，按自己的节奏开始。" />
+    <meta name="description" content="让任务留在视野里。AERO 为 Windows 上的 Codex Desktop 带来六盏任务灯、随手可及的常用操作和 Hey Codex 本地唤醒。" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_CN" />
     <meta property="og:title" content="AERO — 让任务留在视野里。" />
@@ -19,10 +19,11 @@
     <meta property="og:image:height" content="900" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./assets/aero-logo-CHfdccf_.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./assets/silver-horizon-D5XbkYsS.jpg" fetchpriority="high" media="(min-width: 900px)" />
     <title>AERO — 让任务留在视野里。</title>
-    <script type="module" crossorigin src="./assets/home-FE4Fp1ba.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/navigation-rNlKagBD.js">
-    <link rel="stylesheet" crossorigin href="./assets/navigation-axlNs17X.css">
+    <script type="module" crossorigin src="./assets/home-COPcvgda.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/navigation-D29CIosc.js">
+    <link rel="stylesheet" crossorigin href="./assets/navigation-DVmEgRLR.css">
   </head>
   <body>
     <a class="skip-link site-button secondary-button" href="#main-content">跳到主要内容</a>
@@ -63,7 +64,7 @@
       <main id="main-content" tabindex="-1">
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-frame">
-          <div class="hero-copy reveal">
+          <div class="hero-copy">
             <h1 id="hero-title"><span>让任务，</span><span>留在视野里。</span></h1>
             <p><span>六个 Codex 任务，抬眼看进展。</span><span>轻点任务灯，回到对话。</span></p>
             <div class="hero-actions">
@@ -115,12 +116,12 @@
         </section>
 
         <section class="status-section section-pad" id="experience" aria-labelledby="status-title">
-          <div class="section-heading reveal">
+          <div class="section-heading">
             <h2 id="status-title"><span>不必点开，</span><span>也知道进展。</span></h2>
             <p>一眼读懂六个任务，专注手头的事。</p>
           </div>
 
-          <div class="focus-scene reveal" data-phase="complete">
+          <div class="focus-scene" data-phase="complete">
             <div class="focus-document" aria-hidden="true">
               <div class="focus-mini-bar">
                 <i class="appearance-lamp tone-active"></i>
@@ -143,7 +144,7 @@
               <small class="focus-hint">选择下方的灯色，了解对应状态。</small>
             </div>
 
-          <ul class="state-legend reveal" aria-label="任务灯颜色含义">
+          <ul class="state-legend" aria-label="任务灯颜色含义">
             <li><button type="button" data-preview-state="idle" aria-pressed="false"><i aria-hidden="true"></i><span><b>待命</b><small>暂无运行任务</small></span></button></li>
             <li data-tone="active"><button type="button" data-preview-state="active" aria-pressed="false"><i aria-hidden="true"></i><span><b>工作中</b><small>正在处理</small></span></button></li>
             <li data-tone="complete"><button type="button" data-preview-state="complete" aria-pressed="true"><i aria-hidden="true"></i><span><b>已完成</b><small>可以查看</small></span></button></li>
@@ -153,7 +154,7 @@
           </div>
           <p class="visually-hidden" data-preview-announcement role="status" aria-atomic="true"></p>
 
-          <div class="benefit-strip reveal" id="capabilities">
+          <div class="benefit-strip" id="capabilities">
             <article><i class="ui-icon icon-lightning" aria-hidden="true"></i><h3>少切一次窗口。</h3><p>悬停查看工作区与线程名称，点击对应任务灯，直接回到对话。</p></article>
             <article><i class="ui-icon icon-compose" aria-hidden="true"></i><h3>操作就在手边。</h3><p>新建任务、继续、暂停或批准请求，让常用操作触手可及。</p></article>
             <article><i class="ui-icon icon-brain" aria-hidden="true"></i><h3>思考深度，由你决定。</h3><p>在当前模型支持的档位之间切换，让推理强度适合手头的任务。</p></article>
@@ -162,7 +163,7 @@
 
         <section class="ambient-section" id="design">
           <div class="ambient-grid">
-            <article class="custom-story reveal" data-delay="1">
+            <article class="custom-story">
               <div class="story-copy">
                 <h2>你的桌面，<br />你的 AERO。</h2>
                 <p>浅色或深色，展开或收起。把它拖到顺手的位置，自选灯色，排列常用控件。</p>
@@ -187,7 +188,7 @@
         </section>
 
         <section class="voice-story section-pad" id="voice" aria-labelledby="voice-heading">
-          <div class="section-heading reveal">
+          <div class="section-heading">
             <h2 id="voice-heading">一句唤醒，<br />接着聊。</h2>
             <p>不用停下手头的事。说声 “Hey Codex”，就能唤起 Codex Voice。</p>
           </div>
@@ -205,7 +206,7 @@
             <ol class="voice-flow"><li><span>01</span>说声 Hey Codex</li><li><span>02</span>打开语音</li><li><span>03</span>继续对话</li></ol>
           </div>
           <div class="voice-demo-footer"><p>唤醒在本地，对话交给 Codex Voice。</p><button class="site-button secondary-button voice-replay" type="button" aria-label="播放 Hey Codex" disabled><span class="voice-replay-symbol" aria-hidden="true">▷</span> <span class="voice-replay-label">播放</span></button></div>
-          <div class="voice-details reveal">
+          <div class="voice-details">
             <div><h3>唤醒在本地。</h3><p>首次准备语音后，AERO 在电脑上识别唤醒词，不上传音频，也不消耗 Codex 额度。</p></div>
             <div>
             <h3>对话交给 Codex。</h3><p>唤醒后让出麦克风，由 Codex Voice 接手。对话使用 Codex 自身的网络与额度。</p>
@@ -215,22 +216,22 @@
         </section>
 
         <section class="guide-teaser section-pad" id="guide" aria-labelledby="guide-title">
-          <div class="section-heading reveal"><h2 id="guide-title">上手，很简单。</h2><p>先开始，再把 AERO 调成你的样子。</p></div>
+          <div class="section-heading"><h2 id="guide-title">上手，很简单。</h2><p>先开始，再把 AERO 调成你的样子。</p></div>
           <div class="guide-cards">
-            <a class="guide-card reveal" href="./guide.html#install"><span class="guide-card-preview guide-card-preview--bar" aria-hidden="true"><img src="./assets/full-bar-Cg_P4tj5.png" alt="" width="1196" height="72" loading="lazy" decoding="async" /></span><span class="guide-card-index">01</span><h3>安装与开始</h3><p>准备 Codex，完整解压 AERO，找到桌面上的第一盏灯。</p><span class="guide-card-link">查看指南 <i aria-hidden="true">↗</i></span></a>
-            <a class="guide-card reveal" href="./guide.html#everyday"><span class="guide-card-preview" aria-hidden="true"><img src="./assets/appearance-BSQjEIkk.png" alt="" width="780" height="530" loading="lazy" decoding="async" /></span><span class="guide-card-index">02</span><h3>让控制栏更顺手</h3><p>切换完整栏与迷你栏，选择灯色，排列常用控件。</p><span class="guide-card-link">了解日常使用 <i aria-hidden="true">↗</i></span></a>
-            <a class="guide-card reveal" href="./guide.html#voice"><span class="guide-card-preview" aria-hidden="true"><img src="./assets/voice-setup-Cjhk-RyL.png" alt="" width="1170" height="795" loading="lazy" decoding="async" /></span><span class="guide-card-index">03</span><h3>开口，唤醒 Codex</h3><p>准备语音，选好麦克风，再试一句 Hey Codex。</p><span class="guide-card-link">开启语音唤醒 <i aria-hidden="true">↗</i></span></a>
+            <a class="guide-card" href="./guide.html#install"><span class="guide-card-preview guide-card-preview--bar" aria-hidden="true"><img src="./assets/full-bar-Cg_P4tj5.png" alt="" width="1196" height="72" loading="lazy" decoding="async" /></span><span class="guide-card-index">01</span><h3>安装与开始</h3><p>准备 Codex，完整解压 AERO，找到桌面上的第一盏灯。</p><span class="guide-card-link">查看指南 <i aria-hidden="true">↗</i></span></a>
+            <a class="guide-card" href="./guide.html#everyday"><span class="guide-card-preview" aria-hidden="true"><img src="./assets/appearance-BSQjEIkk.png" alt="" width="780" height="530" loading="lazy" decoding="async" /></span><span class="guide-card-index">02</span><h3>让控制栏更顺手</h3><p>切换完整栏与迷你栏，选择灯色，排列常用控件。</p><span class="guide-card-link">了解日常使用 <i aria-hidden="true">↗</i></span></a>
+            <a class="guide-card" href="./guide.html#voice"><span class="guide-card-preview" aria-hidden="true"><img src="./assets/voice-setup-Cjhk-RyL.png" alt="" width="1170" height="795" loading="lazy" decoding="async" /></span><span class="guide-card-index">03</span><h3>开口，唤醒 Codex</h3><p>准备语音，选好麦克风，再试一句 Hey Codex。</p><span class="guide-card-link">开启语音唤醒 <i aria-hidden="true">↗</i></span></a>
           </div>
         </section>
 
         <section class="purchase-section section-pad" id="purchase" aria-labelledby="purchase-title">
-          <div class="purchase-intro reveal">
+          <div class="purchase-intro">
             <h2 id="purchase-title">让 Codex，<br />更顺手。</h2>
             <p>给你的 Codex 工作流，多一点从容。AERO 即将开放，先看看它如何融入你的桌面。</p>
             <a class="site-button secondary-button" href="./guide.html#install">了解使用方式 <span class="button-arrow" aria-hidden="true">↗</span></a>
             <small>为 Windows x64 设计，搭配 Codex Desktop 使用。</small>
           </div>
-          <div class="purchase-card reveal" id="download-app" data-delay="1">
+          <div class="purchase-card" id="download-app">
             <div class="purchase-card-heading">
               <svg aria-hidden="true"><use href="#aero-symbol"/></svg>
               <div><h3>AERO</h3><p>让 Codex，更顺手。</p></div>
@@ -242,7 +243,7 @@
             <a class="site-button secondary-button purchase-github" href="./guide.html">查看使用指南 <span class="button-arrow" aria-hidden="true">↗</span></a>
             <a class="download-release-link" href="./guide.html#license">了解使用许可 <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="purchase-faq reveal">
+          <div class="purchase-faq">
             <details><summary>需要安装哪些东西？</summary><p>先安装并登录 Codex Desktop。AERO 完整解压后即可运行，无需安装 Node.js。想用 Hey Codex 时，再到语音设置中点击「准备语音」。<a class="download-inline-link" href="./guide.html#install">查看开始步骤 ↗</a></p></details>
             <details><summary>如何更新到新版本？</summary><p>先从系统托盘退出 AERO，将新版完整解压到新的文件夹，再打开 AERO.exe。已有外观与语音设置会保留。</p></details>
             <details><summary>包含 Codex 订阅或额度吗？</summary><p>AERO 单独提供桌面控制功能，Codex 账号、订阅及额度需自行准备。</p></details>
