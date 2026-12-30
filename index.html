@@ -21,9 +21,9 @@
     <link rel="icon" href="./assets/aero-logo-CHfdccf_.svg" type="image/svg+xml" />
     <link rel="preload" as="image" href="./assets/silver-horizon-D5XbkYsS.jpg" fetchpriority="high" media="(min-width: 900px)" />
     <title>AERO — 让任务留在视野里。</title>
-    <script type="module" crossorigin src="./assets/home-C4vuHma3.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/navigation-D-ivfILM.js">
-    <link rel="stylesheet" crossorigin href="./assets/navigation-DWCO40su.css">
+    <script type="module" crossorigin src="./assets/home-iWClVlTd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/navigation-CwGjQZ57.js">
+    <link rel="stylesheet" crossorigin href="./assets/navigation-rVmczyh-.css">
   </head>
   <body>
     <a class="skip-link site-button secondary-button" href="#main-content">跳到主要内容</a>
@@ -83,13 +83,13 @@
                 <span class="connection-control" aria-hidden="true">
                   <i class="ui-icon icon-lightning"></i><span class="connection-dot"></span><b>已连接</b>
                 </span>
-                <div class="task-strip" aria-hidden="true">
-                  <span class="task-lens tone-active"></span>
-                  <span class="task-lens tone-complete"></span>
-                  <span class="task-lens tone-waiting"></span>
-                  <span class="task-lens"></span>
-                  <span class="task-lens tone-error"></span>
-                  <span class="task-lens tone-active"></span>
+                <div class="task-strip" role="group" aria-label="切换任务" inert>
+                  <button type="button" class="task-lens tone-active" data-thread="gallery"></button>
+                  <button type="button" class="task-lens tone-complete" data-thread="review"></button>
+                  <button type="button" class="task-lens tone-waiting" data-thread="layout"></button>
+                  <button type="button" class="task-lens" data-thread="notes"></button>
+                  <button type="button" class="task-lens tone-error" data-thread="map"></button>
+                  <button type="button" class="task-lens tone-active" data-thread="audio"></button>
                 </div>
                 <i class="ui-icon icon-brain rail-brain" aria-hidden="true"></i>
                 <div class="reasoning" aria-hidden="true">
@@ -109,8 +109,19 @@
               </div>
             </div>
             </div>
+            <div class="thread-peek" aria-hidden="true">
+              <div class="thread-glass"></div>
+              <div class="thread-paper">
+                <div class="thread-meta">
+                  <span class="thread-workspace"></span><span class="thread-state"></span>
+                </div>
+                <strong class="thread-title"></strong>
+                <span class="thread-message"></span>
+              </div>
+            </div>
+            <p class="visually-hidden" role="status" aria-atomic="true" id="thread-update"></p>
             <div class="hero-mode segmented-control" role="group" aria-label="控制栏展示形态"><span class="segment-indicator" aria-hidden="true"></span><button type="button" data-hero-mode="full" aria-pressed="true">完整控制栏</button><button type="button" data-hero-mode="compact" aria-pressed="false">迷你状态栏</button></div>
-            <div class="hero-mode-caption" id="bar-help"><span>拖到边缘收起，或点右侧四点按钮。</span><span>拖动调整位置，点右侧四点按钮展开。</span>
+            <div class="hero-mode-caption" id="bar-help"><span>点灯切换任务，拖到边缘收起。</span><span>点灯切换任务，点右侧四点按钮展开。</span></div>
           </div>
           </div>
         </section>
@@ -122,26 +133,26 @@
           </div>
 
           <div class="focus-scene" data-phase="complete">
-            <div class="focus-document" aria-hidden="true">
-              <div class="focus-mini-bar">
-                <i class="appearance-lamp tone-active"></i>
-                <span class="focus-signal"></span>
-                <i class="appearance-lamp tone-waiting"></i>
-                <i class="appearance-lamp"></i>
-                <i class="appearance-lamp tone-error"></i>
-                <i class="appearance-lamp tone-active"></i>
-                <span class="appearance-return"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span>
+            <div class="focus-document">
+              <div class="focus-mini-bar" role="group" aria-label="按任务查看状态" inert>
+                <button type="button" class="appearance-lamp tone-active" data-thread="gallery"></button>
+                <button type="button" class="focus-signal" data-thread="review"></button>
+                <button type="button" class="appearance-lamp tone-waiting" data-thread="layout"></button>
+                <button type="button" class="appearance-lamp" data-thread="notes"></button>
+                <button type="button" class="appearance-lamp tone-error" data-thread="map"></button>
+                <button type="button" class="appearance-lamp tone-active" data-thread="audio"></button>
+                <span class="appearance-return" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span>
               </div>
               <div class="focus-notice">
                 <div class="focus-notice-meta"><small class="focus-workspace">产品设计</small><span class="focus-status">已完成</span></div>
                 <b class="focus-title">整理产品评审意见</b>
               </div>
-              <span class="focus-detail">回到对应任务，查看整理结果。</span>
+              <span class="focus-detail">已把 12 条反馈整理成 3 项改进。</span>
             </div>
             <div class="focus-story">
               <h3>做完了，再回来看。</h3>
               <p class="focus-explanation">绿色亮起时，结果已经可以查看。按自己的节奏回到对话。</p>
-              <small class="focus-hint">选择下方的灯色，了解对应状态。</small>
+              <small class="focus-hint">点一盏灯看任务，也可以按颜色查看。</small>
             </div>
 
           <ul class="state-legend" aria-label="任务灯颜色含义">
@@ -170,12 +181,20 @@
                 <a class="appearance-guide-link" href="./guide.html#everyday">了解外观与控件设置 <span aria-hidden="true">↗</span></a>
               </div>
               <div class="settings-demo">
-                <div class="appearance-stage" data-appearance-theme="light" aria-hidden="true">
-                  <div class="appearance-rail">
-                    <i class="appearance-lamp tone-active"></i><i class="appearance-lamp tone-complete"></i><i class="appearance-lamp tone-waiting"></i><i class="appearance-lamp"></i><i class="appearance-lamp tone-error"></i><i class="appearance-lamp tone-active"></i>
-                    <span class="appearance-return"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span>
+                <div class="appearance-stage" data-appearance-theme="light">
+                  <div class="appearance-rail" role="group" aria-label="查看不同外观下的任务" inert>
+                    <button type="button" class="appearance-lamp tone-active" data-thread="gallery"></button>
+                    <button type="button" class="appearance-lamp tone-complete" data-thread="review"></button>
+                    <button type="button" class="appearance-lamp tone-waiting" data-thread="layout"></button>
+                    <button type="button" class="appearance-lamp" data-thread="notes"></button>
+                    <button type="button" class="appearance-lamp tone-error" data-thread="map"></button>
+                    <button type="button" class="appearance-lamp tone-active" data-thread="audio"></button>
+                    <span class="appearance-return" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span>
                   </div>
-                  <span class="appearance-label">晨光一样，清透。</span>
+                  <div class="appearance-info">
+                    <span class="appearance-label">晨光一样，清透。</span>
+                    <span class="appearance-reply"></span>
+                  </div>
                 </div>
                 <div class="appearance-picker segmented-control" role="group" aria-label="控制栏明暗外观">
                   <span class="segment-indicator" aria-hidden="true"></span>
