@@ -1,47 +1,38 @@
-# AERO
+<div align="center">
+  <img src="images/aero-mark.svg" width="72" height="72" alt="" />
+  <h1>AERO</h1>
+  <p><strong>See what’s happening without switching windows.</strong></p>
+  <p>A floating control bar for Codex Desktop on Windows.<br />See what’s done and what’s waiting for you, then return to the right conversation in one click.</p>
+  <p><a href="https://aeolusv.github.io/AERO-Releases/#bar"><strong>Try the control bar ↗</strong></a> · <a href="USAGE.en.md">User guide</a> · <a href="README.md">简体中文</a></p>
+  <p><sub>WINDOWS x64 · COMING SOON · BY AEOLUS</sub></p>
+</div>
 
-[简体中文](README.md) · **English**
+![AERO’s full control bar showing the selected task’s workspace, title, status and progress](images/web-control-bar.png)
 
-Keep your tasks in sight.
+## See progress without leaving your work
 
-AERO is a Windows desktop companion for Codex Desktop. Six task lights and a lightweight floating bar help you switch less and stay focused.
+Hover over a task light to see its workspace and conversation name. Click to return to that conversation in Codex. Check in when a task finishes or needs your input; add an optional completion sound if you’d rather listen for it.
 
-![AERO full control bar](images/full-bar.png)
+## Expand to act. Collapse to stay informed.
 
-[Website](https://aeolusv.github.io/AERO-Releases/) · [User guide](USAGE.en.md) · [What's new](CHANGELOG.md)
+Expand the bar to start, continue or pause tasks, adjust reasoning effort, or respond to requests. Collapse it when you only need to see progress. Drag either bar or snap it to a screen edge, and customize its appearance, task colors and controls.
 
-**Coming soon** · Windows x64
+<div align="center">
+  <img src="images/web-mini-preview.png" width="400" alt="The mini status bar showing progress on a podcast task" />
+  <br />
+  <sub>Website preview · Tap a task to see its progress</sub>
+</div>
 
-## Stay aware. Stay with your work.
+## Say Hey Codex
 
-Follow six tasks at a glance. Hover to see the workspace and task name; click to return to that conversation. When a task finishes, blue turns green. A soft completion sound is optional.
-
-![AERO mini status bar](images/mini-bar.png)
-
-## Familiar actions, within reach.
-
-Create, continue or pause a task, respond to requests, and choose the reasoning effort available for your model. Collapse the bar when you need more space. Both forms can be dragged freely or snapped to a screen edge.
-
-## Make it yours.
-
-Choose light or dark for each bar. Adjust the lamp colors, sounds and control order, and keep only what you use.
-
-![AERO appearance settings](images/appearance.png)
-
-## Say Hey Codex. Keep talking.
-
-AERO recognizes the wake phrase locally. It then pauses listening, releases the microphone and opens Codex Voice. Prepare the optional voice files in Settings once; wake recognition can then work offline. Codex Voice conversations require internet access and use your own Codex account and allowance.
+AERO recognizes the wake phrase locally, then pauses listening, releases the microphone and opens Codex Voice. Prepare the voice files once in Settings. Wake recognition then works offline; the voice conversation still runs online through Codex.
 
 [Set up voice wake-up](USAGE.en.md#hey-codex)
 
-## Get started
+---
 
-Once you receive the AERO package, extract the entire folder and open `AERO.exe`. A signed-in Codex Desktop is required. Public downloads are not currently available. Explore the user guide to get familiar with the controls and voice setup.
+[Website](https://aeolusv.github.io/AERO-Releases/) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/AeolusV/AERO-Releases/issues) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
-This repository contains product information, user documentation and license notices. AERO's application source is not published here.
+The app is not yet available for public download. This repository contains documentation and license notices, not the desktop app’s source code.
 
-## Permission to use
-
-© 2026 Aeolus. AERO is closed-source software. Permission is limited to using the author's unmodified releases and keeping necessary personal backups. Modification, rewriting, redistribution, repackaging or reverse engineering of protected original implementations requires written permission, except as permitted by law. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
-
-By Aeolus.
+<sub>© 2026 Aeolus</sub>

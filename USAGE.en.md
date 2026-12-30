@@ -16,7 +16,9 @@ Node.js is not required. This Beta is unsigned. Verify the author-provided downl
 
 To update, exit AERO from its tray menu, extract the new package to a new folder and open it. Existing appearance and voice settings are retained.
 
-## Six lights, six tasks
+## View and switch tasks
+
+Try the [interactive preview](https://aeolusv.github.io/AERO-Releases/#bar) first. The steps below are for the Windows desktop app.
 
 | Color | Meaning |
 | --- | --- |

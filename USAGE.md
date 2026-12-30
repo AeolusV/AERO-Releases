@@ -16,7 +16,9 @@
 
 更新时，先从托盘退出旧版，再将新版完整解压到新文件夹后打开。已有外观和语音设置会保留。
 
-## 六盏灯，六个任务
+## 查看和切换任务
+
+想先试试？打开[官网交互](https://aeolusv.github.io/AERO-Releases/#bar)，或看[网页操作图解](https://aeolusv.github.io/AERO-Releases/guide.html#web-lights)。以下步骤适用于 Windows 桌面应用。
 
 | 灯色 | 含义 |
 | --- | --- |
